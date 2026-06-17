@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能穿搭助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部天气栏 -->
+    <div class="header">
+        <div>📍 北京 | 25℃ 晴天 ☀️</div>
+        <div>适宜穿：短袖+休闲裤</div>
+    </div>
+
+    <!-- 穿搭推荐卡片 -->
+    <div class="container">
+        <h2>今日专属穿搭</h2>
+        <div class="card">
+            <h3>休闲日常</h3>
+            <p>白色T恤 + 牛仔裤 + 小白鞋</p>
+            <p>适配：晴天 | 上课 | 好心情</p>
+        </div>
+        <div class="card">
+            <h3>温柔风</h3>
+            <p>碎花连衣裙 + 浅口单鞋</p>
+            <p>适配：晴天 | 约会</p>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="nav">
+        <a href="index.html" class="active">首页</a>
+        <a href="style.html">风格</a>
+        <a href="fashion.html">时尚</a>
+        <a href="personal.html">我的</a>
+    </div>
+
+    <!-- 心情弹窗 -->
+    <div id="moodModal" class="modal">
+        <div class="modal-content">
+            <h3>今天心情怎么样？</h3>
+            <button onclick="selectMood('好')">😊 好</button>
+            <button onclick="selectMood('一般')">😐 一般</button>
+            <button onclick="selectMood('差')">😥 差</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

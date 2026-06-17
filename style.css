@@ -1,0 +1,98 @@
+/* 全局基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "微软雅黑", sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    /* 给底部导航留空间 */
+    padding-bottom: 60px;
+}
+
+/* 顶部标题栏 */
+.header {
+    background-color: #ff6ec7;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* 内容区域 */
+.container {
+    padding: 20px;
+}
+
+/* 穿搭卡片 */
+.card {
+    background: white;
+    margin: 12px 0;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #eeeeee;
+}
+
+.card h3 {
+    color: #ff6ec7;
+    margin-bottom: 8px;
+}
+
+/* 底部导航栏 */
+.nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 55px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eee;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+}
+
+/* 当前页面高亮 */
+.nav a.active {
+    color: #ff6ec7;
+    font-weight: bold;
+}
+
+/* 心情弹窗 默认隐藏 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.modal-content button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff6ec7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
